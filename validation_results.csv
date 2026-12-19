@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"output_y=1","output_y=1",PASS,"evidence/T01_normal.txt"
+T02,Missing or empty input,"INVALID_INPUT","INVALID_INPUT",PASS,"evidence/T02_missing.txt"
+T03,Constraint violation (input_a=2),"INVALID_INPUT","INVALID_INPUT",PASS,"evidence/T03_constraint.txt"
